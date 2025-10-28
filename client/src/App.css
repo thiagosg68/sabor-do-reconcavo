@@ -1,0 +1,72 @@
+/* Reset e estilos globais */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.App {
+  font-family: 'Arial', sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* Quebra automática de linha para todo o conteúdo */
+body {
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  word-break: break-word;
+  line-height: 1.6;
+}
+
+/* Quebra automática para elementos de texto */
+p, div, span, h1, h2, h3, h4, h5, h6, li {
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+
+/* Garantir que imagens e vídeos se ajustem ao container */
+img, video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Container responsivo básico */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Links */
+a {
+  color: #5c3a21;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #a0522d;
+}
+
+/* Botões */
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  font-family: inherit;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 15px;
+  }
+}
